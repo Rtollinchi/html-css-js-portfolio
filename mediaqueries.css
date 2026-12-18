@@ -1,7 +1,6 @@
 /* >=1440 */
 @media screen and (min-width: 1440px) {
   section { margin: 0 15rem; }
-  .article-containers { gap: 3rem; }
   .section__pic-container { width: 450px; height: 450px; }
 }
 
@@ -9,7 +8,6 @@
 @media screen and (min-width: 1920px) {
   body { max-width: 1920px; margin: 0 auto; }
   section { margin: 0 20rem; }
-  .article-containers { gap: 4rem; }
   .section__pic-container { width: 500px; height: 500px; }
   .title { font-size: 3.5rem; }
   .section__text__p1, .section__text__p2 { font-size: 2rem; }
@@ -25,7 +23,6 @@
   section { margin: 0 5%; }
   #profile .section__pic-container { width: 275px; height: 275px; margin: 60px auto 1.5rem; }
   .about-containers { flex-wrap: wrap; }
-  .arrow { display: none; }
 
   /* Better mobile nav spacing */
   .nav-inner {
@@ -38,7 +35,6 @@
   section { margin: 0 4%; padding-top: 3vh; }
   #profile { min-height: auto; padding-bottom: 3rem; }
   .section__pic-container { width: 300px; height: 300px; }
-  .article-containers { gap: 2rem; }
   .about-containers { gap: 1.5rem; }
 
   /* Stack about section on smaller screens */
@@ -52,10 +48,19 @@
   }
 }
 
+/* <=600 highlights stack */
+@media screen and (max-width: 600px) {
+  .highlights { grid-template-columns: 1fr; }
+}
+
 /* <=900 — projects 3-col → 1-col */
 @media screen and (max-width: 900px) {
   .projects-three-grid {
     grid-template-columns: 1fr;
+  }
+  .projects-three-grid > .project-no-img,
+  .projects-three-grid > .project-no-img:nth-child(-n + 2) {
+    grid-column: auto;
   }
 }
 
@@ -107,20 +112,6 @@
     justify-content: center;
     width: 100%;
     margin: 1.5rem auto 0 auto;
-  }
-
-  .article-containers {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1.25rem;
-    padding: 0 10px;
-  }
-
-  article {
-    width: auto;
-    min-width: 8rem;
-    margin-bottom: .75rem;
   }
 
   .projects-row {

@@ -5,12 +5,30 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Rubin Tollinchi | Portfolio</title>
+    <meta
+      name="description"
+      content="Rubin Tollinchi is a software engineer focused on AI automation, test automation and application security. See projects built with Python, LangChain, Claude, React and Azure."
+    />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Rubin Tollinchi | Software Engineer" />
+    <meta
+      property="og:description"
+      content="AI automation, test automation and application security. Projects, skills and resume."
+    />
+    <meta property="og:image" content="./assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <nav id="desktop-nav" class="site-nav" aria-label="Primary">
       <div class="nav-inner">
         <a href="#" class="logo">Rubin Tollinchi</a>
@@ -71,50 +89,43 @@
       <section id="profile">
         <div class="section__pic-container">
           <img
-            src="./assets/profile-pic.png"
+            src="./assets/profile-pic.webp"
             alt="Rubin Tollinchi headshot"
+            width="553"
+            height="605"
             loading="eager"
+            fetchpriority="high"
           />
         </div>
         <div class="section__text">
           <p class="section__text__p1">Hello, I'm</p>
           <h1 class="title">Rubin Tollinchi</h1>
-          <p class="section__text__p2">Software Engineer</p>
+          <p class="section__text__p2">Software Engineer &middot; AI Automation</p>
+          <p class="hero-tagline">
+            I build LLM-powered automation and test automation that turn manual,
+            error-prone workflows into reliable systems.
+          </p>
           <div class="btn-container">
-            <button
-              class="btn btn-color-2"
-              onclick="window.open('./assets/Rubin_Tollinchi_Resume.pdf')"
+            <a
+              class="btn btn-primary"
+              href="./assets/Rubin_Tollinchi_Resume.pdf"
+              download
+              >Download Resume</a
             >
-              Download Resume
-            </button>
-            <button
-              class="btn btn-color-1"
-              onclick="location.href='./#contact'"
-            >
-              Contact Info
-            </button>
+            <a class="btn btn-secondary" href="#contact">Contact Info</a>
           </div>
           <div id="socials-container">
-            <img
-              src="./assets/linkedin.png"
-              alt="LinkedIn profile"
-              class="icon"
-              onclick="location.href='https://www.linkedin.com/in/rubintollinchi/'"
-            />
-            <img
-              src="./assets/github.png"
-              alt="GitHub profile"
-              class="icon"
-              onclick="location.href='https://github.com/Rtollinchi'"
-            />
+            <a
+              href="https://www.linkedin.com/in/rubintollinchi/"
+              target="_blank"
+              rel="noopener"
+              ><img src="./assets/linkedin.png" alt="LinkedIn profile" class="icon"
+            /></a>
+            <a href="https://github.com/Rtollinchi" target="_blank" rel="noopener"
+              ><img src="./assets/github.png" alt="GitHub profile" class="icon"
+            /></a>
           </div>
         </div>
-        <img
-          src="./assets/arrow.png"
-          alt="Scroll to about section"
-          class="icon arrow"
-          onclick="location.href='./#about'"
-        />
       </section>
 
       <section id="about">
@@ -123,7 +134,9 @@
         <div class="section-container">
           <div class="section__pic-container">
             <img
-              src="./assets/about-pic.png"
+              src="./assets/about-pic.webp"
+              width="900"
+              height="852"
               alt="Rubin working at a desk"
               class="about-pic"
               loading="lazy"
@@ -139,7 +152,8 @@
                 />
                 <h3>Experience</h3>
                 <p>
-                  <strong>Software Engineer</strong><br />Verizon | August 2024 – August 2025
+                  <strong>Storekeeper</strong><br />Reworld | Oct 2025 – Present<br />
+                  <strong>Software Engineer</strong><br />Verizon | Aug 2024 – Aug 2025
                 </p>
               </div>
               <div class="details-container">
@@ -160,17 +174,25 @@
             </div>
             <div class="text-container">
               <p>
-                Software Engineer specializing in test automation and application security remediation. At Verizon, built 200+ Playwright tests and resolved 100+ critical vulnerabilities using Fortify, BlackDuck, and Sysdig. Strong JavaScript/TypeScript and Python skills with hands-on experience building automation, developer tooling, and AI-assisted workflows. Career-changer with 12 years in financial services bringing business acumen and client relationship management skills.
+                Software Engineer focused on AI automation, test automation and application security. I turn manual, error-prone workflows into reliable systems, most recently with LLM-powered document-processing workflows in Python and Claude. Career-changer with over 10 years in financial services, bringing client communication and business sense to technical work.
               </p>
             </div>
+            <ul class="highlights" aria-label="Career highlights">
+              <li>
+                <strong>200+</strong>
+                <span>Playwright UI tests built and maintained</span>
+              </li>
+              <li>
+                <strong>100+</strong>
+                <span>Critical and high-severity vulnerabilities remediated</span>
+              </li>
+              <li>
+                <strong>LLM</strong>
+                <span>Terraform plan summarizer on LangGraph, Claude and AWS Bedrock</span>
+              </li>
+            </ul>
           </div>
         </div>
-        <img
-          src="./assets/arrow.png"
-          alt="Scroll to experience section"
-          class="icon arrow"
-          onclick="location.href='./#experience'"
-        />
       </section>
 
       <section id="experience">
@@ -232,16 +254,8 @@
               </div>
             </div>
             <div class="details-container">
-              <h2 class="experience-sub-title">Backend Development</h2>
+              <h2 class="experience-sub-title">Backend &amp; Cloud</h2>
               <div class="article-containers">
-                <article>
-                  <img
-                    src="./assets/skills-icons/postgresql.svg"
-                    alt="PostgreSQL"
-                    class="icon skill-icon"
-                  />
-                  <div><h3>PostgreSQL</h3></div>
-                </article>
                 <article>
                   <img
                     src="./assets/skills-icons/nodejs.svg"
@@ -260,27 +274,11 @@
                 </article>
                 <article>
                   <img
-                    src="./assets/skills-icons/github-alt.svg"
-                    alt="Git and GitHub"
+                    src="./assets/skills-icons/postgresql.svg"
+                    alt="PostgreSQL"
                     class="icon skill-icon"
                   />
-                  <div><h3>Git/GitHub</h3></div>
-                </article>
-                <article>
-                  <img
-                    src="./assets/skills-icons/azure.svg"
-                    alt="Microsoft Azure"
-                    class="icon skill-icon"
-                  />
-                  <div><h3>Azure/Entra ID</h3></div>
-                </article>
-                <article>
-                  <img
-                    src="./assets/skills-icons/python.svg"
-                    alt="Python"
-                    class="icon skill-icon"
-                  />
-                  <div><h3>Python</h3></div>
+                  <div><h3>PostgreSQL</h3></div>
                 </article>
                 <article>
                   <img
@@ -291,12 +289,19 @@
                   <div><h3>Sequelize</h3></div>
                 </article>
                 <article>
+                  <img
+                    src="./assets/skills-icons/azure.svg"
+                    alt="Microsoft Azure"
+                    class="icon skill-icon"
+                  />
+                  <div><h3>Azure/Entra ID</h3></div>
+                </article>
+                <article>
                     <img
                       src="./assets/skills-icons/aws.svg"
                       alt="Amazon Web Services"
                       class="icon skill-icon"
                     />
-                  </a>
                   <div><h3>AWS</h3></div>
                 </article>
                 <article>
@@ -309,19 +314,24 @@
                 </article>
                 <article>
                   <img
-                    src="./assets/skills-icons/playwright.svg"
-                    alt="Playwright Testing"
-                    class="icon skill-icon"
-                  />
-                  <div><h3>Playwright Testing</h3></div>
-                </article>
-                <article>
-                  <img
                     src="./assets/skills-icons/docker.svg"
                     alt="Docker"
                     class="icon skill-icon"
                   />
                   <div><h3>Docker</h3></div>
+                </article>
+              </div>
+            </div>
+            <div class="details-container">
+              <h2 class="experience-sub-title">AI &amp; Test Automation</h2>
+              <div class="article-containers">
+                <article>
+                  <img
+                    src="./assets/skills-icons/python.svg"
+                    alt="Python"
+                    class="icon skill-icon"
+                  />
+                  <div><h3>Python</h3></div>
                 </article>
                 <article>
                   <img
@@ -339,6 +349,20 @@
                   />
                   <div><h3>LangGraph</h3></div>
                 </article>
+                <article>
+                  <img
+                    src="./assets/skills-icons/playwright.svg"
+                    alt="Playwright Testing"
+                    class="icon skill-icon"
+                  />
+                  <div><h3>Playwright Testing</h3></div>
+                </article>
+              </div>
+              <p class="skill-note">Also: Anthropic Claude, AWS Bedrock, OpenAI APIs, RAG, FAISS, Pydantic, structured outputs</p>
+            </div>
+            <div class="details-container">
+              <h2 class="experience-sub-title">Security &amp; Tooling</h2>
+              <div class="article-containers">
                 <article>
                   <img
                     src="./assets/skills-icons/fortify.svg"
@@ -363,16 +387,18 @@
                   />
                   <div><h3>Sysdig</h3></div>
                 </article>
+                <article>
+                  <img
+                    src="./assets/skills-icons/github-alt.svg"
+                    alt="Git and GitHub"
+                    class="icon skill-icon"
+                  />
+                  <div><h3>Git/GitHub</h3></div>
+                </article>
               </div>
             </div>
           </div>
         </div>
-        <img
-          src="./assets/arrow.png"
-          alt="Scroll to projects section"
-          class="icon arrow"
-          onclick="location.href='./#projects'"
-        />
       </section>
 
       <section id="projects">
@@ -380,68 +406,71 @@
         <h1 class="title">Projects</h1>
         <div class="projects-three-grid">
           <div class="details-container color-container project-no-img">
-            <h2 class="experience-sub-title project-title">SQL Query Buddy</h2>
+            <span class="project-badge status-wip">In progress</span>
+            <h2 class="experience-sub-title project-title">Doc Organizer (AI Document Workflow)</h2>
             <p class="project-description">
-              Conversational assistant that converts natural language questions into SQL queries using Retrieval-Augmented Generation (RAG) over database schema context. Helps non-SQL users safely query databases while maintaining data integrity. Built with Python, LangChain, OpenAI GPT-4, and vector databases for semantic search and context retrieval.
+              LLM-assisted pipeline that reads and files repetitive back-office paperwork such as credit card receipts, packing slips, and vendor purchase orders. Uses Claude Vision to extract fields from scanned documents, lets you confirm each one, then renames and files the document. Evolved from an earlier Ollama/LLaMA Vision prototype. Currently in progress.
             </p>
-            <p class="project-tech">Python &bull; LangChain &bull; OpenAI GPT-3.5 &bull; FAISS &bull; SQLite &bull; SQLAlchemy &bull; Gradio</p>
+            <ul class="project-tech"><li>Python</li><li>Claude Vision (Anthropic API)</li><li>pdf2image</li><li>Pillow</li><li>Pydantic</li><li>pytest</li></ul>
             <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/Rtollinchi/SQL_Query_Buddy'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://huggingface.co/spaces/Cubert23/sql-query-buddy'"
-              >
-                Live Demo
-              </button>
+              <a class="btn btn-color-2 project-btn" href="https://github.com/Rtollinchi/doc-organizer-v2" target="_blank" rel="noopener">Github</a>
             </div>
           </div>
           <div class="details-container color-container project-no-img">
+            <span class="project-badge status-proto">Client prototype</span>
+            <h2 class="experience-sub-title project-title">Average Joe's Cornhole Prototype</h2>
+            <p class="project-description">
+              Five-page static prototype site built on spec for a local cornhole business, designed to help players compare bag speed ratings, pick the right bag, and find where to play. Mobile-first and deployed as a lightweight static site.
+            </p>
+            <ul class="project-tech"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="btn-container">
+              <a class="btn btn-color-2 project-btn" href="https://github.com/Rtollinchi/average-joes-prototype" target="_blank" rel="noopener">Github</a>
+            </div>
+          </div>
+          <div class="details-container color-container project-no-img">
+            <span class="project-badge status-live">Live demo</span>
+            <h2 class="experience-sub-title project-title">SQL Query Buddy</h2>
+            <p class="project-description">
+              Conversational assistant that converts natural language questions into SQL queries using Retrieval-Augmented Generation (RAG) over database schema context. Helps non-SQL users safely query databases while maintaining data integrity. Built with Python, LangChain, OpenAI GPT-3.5, and FAISS vector search for semantic search and context retrieval.
+            </p>
+            <ul class="project-tech"><li>Python</li><li>LangChain</li><li>OpenAI GPT-3.5</li><li>FAISS</li><li>SQLite</li><li>SQLAlchemy</li><li>Gradio</li></ul>
+            <div class="btn-container">
+              <a class="btn btn-color-2 project-btn" href="https://github.com/Rtollinchi/SQL_Query_Buddy" target="_blank" rel="noopener">Github</a>
+              <a class="btn btn-color-2 project-btn" href="https://huggingface.co/spaces/Cubert23/sql-query-buddy" target="_blank" rel="noopener">Live Demo</a>
+            </div>
+          </div>
+          <div class="details-container color-container project-no-img">
+            <span class="project-badge">Personal project</span>
             <h2 class="experience-sub-title project-title">Azure Directory Management System</h2>
             <p class="project-description">
               Enterprise-grade directory management application leveraging Microsoft Graph API for streamlined user administration and directory operations. Features Azure Active Directory authentication with MSAL, granular role-based access controls (RBAC), and RESTful API endpoints for seamless data synchronization across organizational units.
             </p>
-            <p class="project-tech">JavaScript &bull; React &bull; Tailwind CSS &bull; Node.js &bull; Express &bull; Microsoft Graph API &bull; Azure AD &bull; MSAL &bull; OAuth 2.0</p>
+            <ul class="project-tech"><li>JavaScript</li><li>React</li><li>Tailwind CSS</li><li>Node.js</li><li>Express</li><li>Microsoft Graph API</li><li>Azure AD</li><li>MSAL</li><li>OAuth 2.0</li></ul>
             <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/Rtollinchi/AzureDirectoryProject'"
-              >
-                Github
-              </button>
+              <a class="btn btn-color-2 project-btn" href="https://github.com/Rtollinchi/AzureDirectoryProject" target="_blank" rel="noopener">Github</a>
             </div>
           </div>
           <div class="details-container color-container project-no-img">
+            <span class="project-badge">Personal project</span>
             <h2 class="experience-sub-title project-title">AI Code Generator</h2>
             <p class="project-description">
               AI-powered code generation tool using OpenAI GPT-4 and Gradio to generate production-ready code in Python, JavaScript, and Java with inline explanations and documentation. Designed to accelerate development workflows and serve as a learning tool for developers exploring new languages or frameworks.
             </p>
-            <p class="project-tech">Python &bull; OpenAI GPT-4 API &bull; Gradio</p>
+            <ul class="project-tech"><li>Python</li><li>OpenAI GPT-4 API</li><li>Gradio</li></ul>
             <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/Rtollinchi/AI-powered-code-generator-'"
-              >
-                Github
-              </button>
+              <a class="btn btn-color-2 project-btn" href="https://github.com/Rtollinchi/AI-powered-code-generator-" target="_blank" rel="noopener">Github</a>
             </div>
           </div>
         </div>
-        <img
-          src="./assets/arrow.png"
-          alt="Scroll to contact section"
-          class="icon arrow"
-          onclick="location.href='./#contact'"
-        />
       </section>
 
       <section id="contact">
         <p class="section__text__p1">Get in Touch</p>
         <h1 class="title">Contact Me</h1>
+        <p class="contact-intro">
+          Open to software engineering roles in AI automation and test
+          automation. The fastest way to reach me is email.
+        </p>
         <div class="contact-info-upper-container">
           <div class="contact-info-container">
             <img
@@ -451,6 +480,18 @@
             />
             <p>
               <a href="mailto:Rtollinchi23@gmail.com">Rtollinchi23@gmail.com</a>
+            </p>
+          </div>
+          <div class="contact-info-container">
+            <img
+              src="./assets/github.png"
+              alt="GitHub icon"
+              class="icon contact-icon"
+            />
+            <p>
+              <a href="https://github.com/Rtollinchi" target="_blank" rel="noopener"
+                >github.com/Rtollinchi</a
+              >
             </p>
           </div>
           <div class="contact-info-container">
@@ -475,13 +516,17 @@
           <ul class="nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="#experience">Experience</a></li>
-            <li><a href="#highlights">Highlights</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
       </nav>
-      <p>Copyright &#169; 2025 Rubin Tollinchi All Rights Reserved</p>
+      <div class="footer-social">
+        <a href="https://github.com/Rtollinchi" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/rubintollinchi" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:Rtollinchi23@gmail.com">Email</a>
+      </div>
+      <p>Copyright &#169; 2026 Rubin Tollinchi. All rights reserved.</p>
     </footer>
 
     <script src="script.js"></script>
